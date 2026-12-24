@@ -4,6 +4,17 @@ Cronología interactiva de la política española desde el año 2000: elecciones
 
 Hecha con React + Vite.
 
+## Capturas
+
+<p align="center"><img src="docs/capturas/inicio.png" alt="Portada con la barra de gobiernos y el inicio de la cronología" width="820"></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/capturas/elecciones.png" alt="Resultados de unas elecciones generales con el reparto de escaños"><br><sub><b>Elecciones y hemiciclo</b></sub></td>
+    <td align="center" width="50%"><img src="docs/capturas/estadisticas.png" alt="Gráficas de vivienda, inmigración, inflación y paro por año"><br><sub><b>Estadísticas</b></sub></td>
+  </tr>
+</table>
+
 ## Uso
 
 ```bash
